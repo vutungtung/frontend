@@ -10,6 +10,7 @@ interface Category {
   c_id: number;
   name: string;
 }
+//jdfgjaf
 
 const AddVehicleForm = ({ onSave, onClose }: AddVehicleFormProps) => {
   const [formData, setFormData] = useState({
